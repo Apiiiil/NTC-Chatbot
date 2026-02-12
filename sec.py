@@ -1,5 +1,6 @@
 
 
+import json
 from bs4 import BeautifulSoup
 import requests
 import csv
@@ -67,3 +68,5 @@ with open("ntc_content.csv", "w", newline="", encoding="utf-8") as f:
             break
 
 print("ntc_content.csv created successfully")
+
+json.dump(model, open("model.json", "w"), indent=2)
